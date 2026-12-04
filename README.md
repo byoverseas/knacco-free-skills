@@ -85,7 +85,7 @@ Download the repository and copy a product folder into the skills folder in your
 ## Skills
 
 <p align="center">
-  <img src="./assets/readme/skills.webp" width="100%" alt="Covers of the six free Knacco products listed below.">
+  <img src="./assets/readme/skills.webp" width="100%" alt="Covers of six of the free Knacco products listed below.">
 </p>
 
 | Product |
@@ -96,6 +96,7 @@ Download the repository and copy a product folder into the skills folder in your
 | **[Lead Magnet Planner](skills/kit-lead-magnet-builder)** · Workflow<br>Rank free-offer ideas for your audience and paid offer, then prepare a build specification with clear inputs, outputs and success measures. |
 | **[Data Research & Press Kit](skills/kit-data-study-press-pack)** · Workflow<br>Plan a focused data study, check a sample of the records, and prepare findings and press materials with a documented method. |
 | **[AI Project Memory](skills/kit-agent-memory-system)** · Guide<br>Organize workspace, project and campaign decisions in readable memory files, then check for stale information, conflicting records and missing details. |
+| **[Hebrew Copy Checker](skills/kit-hebrew-copy-check)** · Skill<br>Write and check Hebrew marketing copy for Israeli readers: natural wording, final letters, gershayim, shekel prices, Israeli phone numbers, right-to-left layout and the advertisement label on promotional email. |
 
 ## Example
 
