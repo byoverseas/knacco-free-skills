@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Check Hebrew marketing copy for the mistakes that Israeli readers notice.
+"""Check Hebrew writing for the mistakes that Israeli readers notice.
 
 Standard library only. Reads a UTF-8 text or Markdown file (or standard input)
 and reports findings by line. Exit code 0: no errors; 1: errors found; 2: bad input.
 
-  python3 hebrew_copy_check.py copy.txt
-  python3 hebrew_copy_check.py copy.txt --kind email-subject --promotional
-  python3 hebrew_copy_check.py --example > copy.txt
+  python3 hebrew_writing_check.py copy.txt
+  python3 hebrew_writing_check.py copy.txt --kind email-subject --promotional
+  python3 hebrew_writing_check.py --example > copy.txt
 """
 import argparse
 import json

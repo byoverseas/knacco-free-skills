@@ -1,11 +1,11 @@
 ---
-name: kit-hebrew-copy-check
-description: "Write and check Hebrew marketing copy for Israeli readers: natural wording, final letters, gershayim, shekel prices, Israeli phone numbers, right-to-left layout and the advertisement label on promotional email."
+name: kit-hebrew-writing
+description: "Write Hebrew that reads as Hebrew, from a formal book chapter or customer email to a social post: natural wording and syntax, agreement, full spelling, shekel prices, Israeli dates and phone numbers, right-to-left layout and the advertisement label on promotional email, with a local check."
 ---
 
-# Hebrew Copy Checker (בודק קופי בעברית)
+# Hebrew Writing (בודק קופי בעברית)
 
-For posts, emails, landing pages and product text written in Hebrew for readers in Israel. The skill writes or edits the copy as Hebrew, not as translated English, then runs a local check for the mistakes Israeli readers notice first.
+For book chapters, customer emails, pages, product text and social posts written in Hebrew for readers in Israel. The skill writes or edits the copy as Hebrew, not as translated English, then runs a local check for the mistakes Israeli readers notice first.
 
 Status: **v1.1** | Category: **Skills** | Price: **Free**
 
@@ -24,11 +24,11 @@ Read [the guide](GUIDE.md) before the first edit. Run the tool from this folder.
 - **Write new copy** → `GUIDE.md` steps 1 to 3, then run the check.
 - **Edit a translation or machine-written text** → `references/translated-hebrew.md`, rewrite, then run the check.
 - **A text in one person's name** → add `--author <first name>` so the check catches a switch to the third person.
-- **Check a text** → `python3 tools/hebrew_copy_check.py copy.txt`.
-- **Check a promotional email** → first line is the subject: `python3 tools/hebrew_copy_check.py email.txt --kind email --promotional`.
+- **Check a text** → `python3 tools/hebrew_writing_check.py copy.txt`.
+- **Check a promotional email** → first line is the subject: `python3 tools/hebrew_writing_check.py email.txt --kind email --promotional`.
 - **Prices, dates, phones** → `references/israeli-formats.md`.
 - **Email rules** → `references/israeli-email-rules.md`.
-- **See the tool at work** → `python3 tools/hebrew_copy_check.py --example > sample.txt`, then check `sample.txt`.
+- **See the tool at work** → `python3 tools/hebrew_writing_check.py --example > sample.txt`, then check `sample.txt`.
 
 ## Rules that are not negotiable
 
@@ -49,4 +49,4 @@ Read [the guide](GUIDE.md) before the first edit. Run the tool from this folder.
 | `references/translated-hebrew.md` | Writing Hebrew that reads as Hebrew: concrete sentences, person and address, translated structures, word choice, agreement, rhythm |
 | `references/israeli-formats.md` | Maqaf, gershayim, full spelling, shekel prices, VAT wording, numbers, dates, phone numbers, direction |
 | `references/israeli-email-rules.md` | Section 30A in short: consent, the label, sender details, refusal |
-| `tools/hebrew_copy_check.py` | The local check: errors, warnings and notes by line; exit 1 on errors |
+| `tools/hebrew_writing_check.py` | The local check: errors, warnings and notes by line; exit 1 on errors |

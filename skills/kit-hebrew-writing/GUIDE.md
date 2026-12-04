@@ -1,4 +1,4 @@
-# Hebrew Copy Checker: the guide
+# Hebrew Writing: the guide
 
 Four steps. The first three are writing. The fourth is a check that runs on your machine.
 
@@ -43,8 +43,8 @@ Choose once, then keep to it through the text (`references/israeli-formats.md`):
 ## Step 4. Run the check
 
 ```sh
-python3 tools/hebrew_copy_check.py copy.txt
-python3 tools/hebrew_copy_check.py email.txt --kind email --promotional
+python3 tools/hebrew_writing_check.py copy.txt
+python3 tools/hebrew_writing_check.py email.txt --kind email --promotional
 ```
 
 For an email, the first line of the file is the subject.

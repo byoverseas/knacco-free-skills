@@ -1,4 +1,0 @@
-interface:
-  display_name: "Hebrew Copy Checker"
-  short_description: "Hebrew Copy Checker"
-  default_prompt: "Use Hebrew Copy Checker to write or edit Hebrew marketing copy for Israeli readers, then check final letters, abbreviations, shekel prices, phone numbers, direction and the advertisement label."

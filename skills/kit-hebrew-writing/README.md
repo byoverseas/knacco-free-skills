@@ -1,6 +1,8 @@
-# Hebrew Copy Checker (בודק קופי בעברית)
+# Hebrew Writing (בודק קופי בעברית)
 
-Write and check Hebrew marketing copy for Israeli readers: natural wording, final letters, gershayim, shekel prices, Israeli phone numbers, right-to-left layout and the advertisement label on promotional email.
+Write Hebrew that reads as Hebrew, from a formal book chapter or customer email to a social post: natural wording and syntax, agreement, full spelling, shekel prices, Israeli dates and phone numbers, right-to-left layout and the advertisement label on promotional email, with a local check.
+
+סקיל כתיבה בעברית מסייע לסוכן לכתוב עברית טובה. הוא מלמד אותו שיטות כתיבה שונות, מתוך הבנה שלבינה מלאכותית עדיין אין הכישורים לכתוב עברית בתחביר נכון. הסקיל נבנה על יותר מ־100 שיטות כתיבה וכללים של השפה העברית. מכתיבה רשמית לספר או מייל ללקוחות ועד פוסט לרשתות החברתיות, הסקיל הזה בשבילכם.
 
 Installation is described in the [repository README](../../README.md#installation).
 
@@ -11,8 +13,8 @@ Give your agent a Hebrew text, or a brief in any language, and say where it will
 The tool also runs from a terminal, inside this folder:
 
 ```sh
-python3 tools/hebrew_copy_check.py --example > sample.txt
-python3 tools/hebrew_copy_check.py sample.txt --kind email --promotional
+python3 tools/hebrew_writing_check.py --example > sample.txt
+python3 tools/hebrew_writing_check.py sample.txt --kind email --promotional
 ```
 
 ## Contents
@@ -22,7 +24,7 @@ python3 tools/hebrew_copy_check.py sample.txt --kind email --promotional
 | `SKILL.md` | The instructions your agent loads |
 | `GUIDE.md` | The full method |
 | `references/` | Reference notes: writing Hebrew that reads as Hebrew, Israeli formats and marks, and the rule on promotional email |
-| `tools/` | `hebrew_copy_check.py` |
+| `tools/` | `hebrew_writing_check.py` |
 | `agents/openai.yaml` | Display details for Codex |
 
 ## Requirements
