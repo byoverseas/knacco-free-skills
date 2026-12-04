@@ -2,7 +2,7 @@
 
 Write Hebrew that reads as Hebrew, from a formal book chapter or customer email to a social post: natural wording and syntax, agreement, full spelling, shekel prices, Israeli dates and phone numbers, right-to-left layout and the advertisement label on promotional email, with a local check.
 
-סקיל כתיבה בעברית מסייע לסוכן לכתוב עברית נכונה. הוא מלמד אותו שיטות כתיבה שונות, מתוך הבנה שלבינה מלאכותית עדיין אין הכישורים לכתוב עברית בתחביר נכון. הסקיל נבנה על יותר מ־100 שיטות כתיבה וכללים של השפה העברית. מכתיבה רשמית לספר או מייל ללקוחות ועד פוסט לרשתות החברתיות, הסקיל הזה בשבילכם.
+סקיל כתיבה בעברית מסייע לסוכן לכתוב עברית נכונה. הוא מלמד אותו שיטות כתיבה שונות, מתוך הבנה שלבינה מלאכותית עדיין אין הכישורים לכתוב עברית בתחביר נכון. הסקיל נבנה בעזרת יותר ממיליון מאגרי מידע ויותר מ־100 שיטות כתיבה וכללים של השפה העברית. מכתיבה רשמית לספר או מייל ללקוחות ועד פוסט לרשתות החברתיות, הסקיל הזה בשבילכם.
 
 Installation is described in the [repository README](../../README.md#installation).
 
