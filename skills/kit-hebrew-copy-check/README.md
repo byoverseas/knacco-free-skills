@@ -21,13 +21,13 @@ python3 tools/hebrew_copy_check.py sample.txt --kind email --promotional
 | --- | --- |
 | `SKILL.md` | The instructions your agent loads |
 | `GUIDE.md` | The full method |
-| `references/` | Reference notes: translated Hebrew, Israeli formats and promotional email |
+| `references/` | Reference notes: writing Hebrew that reads as Hebrew, Israeli formats and marks, and the rule on promotional email |
 | `tools/` | `hebrew_copy_check.py` |
 | `agents/openai.yaml` | Display details for Codex |
 
 ## Requirements
 
-Python 3.9 or newer for the included tool (standard library only). The tool checks form and layout. It does not judge style, and it is not legal advice.
+Python 3.9 or newer for the included tool (standard library only). The tool checks form and layout. Its wording findings are notes for the writer to judge, and nothing in it is legal advice.
 
 ## Licence and reuse
 

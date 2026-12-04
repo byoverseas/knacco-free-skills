@@ -12,6 +12,8 @@ Address the reader in the plural (אתם, שלכם) unless the brand already spe
 
 ## Step 2. Write it as Hebrew
 
+- Every sentence names something the reader can picture.
+- One speaker: a text in your own name says אני or אנחנו throughout.
 - Short sentences. One idea in each.
 - Start with the verb or the benefit, not with the brand.
 - Everyday words: "קונים פעם אחת" and not "מבצעים רכישה חד-פעמית".
@@ -30,8 +32,10 @@ More pairs are in `references/translated-hebrew.md`.
 
 Choose once, then keep to it through the text (`references/israeli-formats.md`):
 
+- A prefix before a number or a Latin word takes a maqaf: ב־27, ל־PDF.
 - Price: ₪249 or 249 ש״ח. Say whether it includes VAT (כולל מע״מ) when you sell to businesses.
 - Date: 27 בנובמבר, or 27.11.2026. Day first, always.
+- Number words: שלושה קורסים, שלוש חבילות.
 - Hours: 09:00 to 17:00, on a 24-hour clock.
 - Phone: 050-123-4567; from abroad +972-50-123-4567.
 - A discount on everything: "40% הנחה על כל החנות".
@@ -53,16 +57,16 @@ For an email, the first line of the file is the subject.
 
 What the tool looks for:
 
-- A regular letter at the end of a word where a final letter belongs (משתלמ → משתלם), and a final letter inside a word.
-- Straight quote marks in abbreviations (ש"ח → ש״ח, מע"מ → מע״מ).
-- A prefix letter cut off from a number or a Latin word (ב 31 → ב-31, ב WhatsApp → ב-WhatsApp).
-- A space after ₪, or ₪ and ש״ח in one line.
-- A space before a punctuation mark, and repeated marks.
-- An Israeli phone number written as one block of digits.
-- A line that starts with a Latin word and will display left-to-right.
-- In a promotional email: the word פרסומת at the start of the subject, a way to unsubscribe, and a contact detail.
+- **Letters and marks:** a regular letter where a final letter belongs (משתלמ → משתלם), straight quote marks in abbreviations (ש"ח → ש״ח), a prefix cut off from a number or a Latin word (ב 31 → ב־31), a keyboard hyphen where a maqaf belongs, a hyphen in a range, invisible direction marks.
+- **Agreement:** number words with the wrong ending (שלוש אנשים → שלושה אנשים), an adjective in the wrong gender (מערכת חדש), "יומיים עבודה".
+- **Speaker and reader:** singular and plural address in one text, slash forms (לקוח/ה), and with `--author` a first-person text that also speaks about its author by name.
+- **Wording:** office-formal words (על מנת, הננו), translated openings (אנחנו נרגשים להכריז), "לחצו כאן", abstract filler, absolute promises, slang, four very short sentences in a row.
+- **Prices and numbers:** a space after ₪, ₪ and ש״ח together, "בלי מע״מ", two words of approximation, an Israeli phone number written as one block.
+- **Not ready:** placeholders such as [קישור], blank lines to fill and TODO.
+- **Direction:** a line that starts with a Latin word.
+- **Promotional email:** the word פרסומת at the start of the subject, a way to refuse with an address, and the sender's details.
 
-A word that ends in פ gets a note, not an error, because foreign words and names keep it (קליפ, פיליפ).
+A word that ends in פ gets a note, not an error, because borrowed words and names keep it (קליפ, פיליפ). Wording findings are notes: the tool points, the writer decides.
 
 ## Review order
 

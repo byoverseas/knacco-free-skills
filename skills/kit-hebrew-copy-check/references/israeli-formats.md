@@ -1,26 +1,47 @@
-# Israeli formats
+# Israeli formats and marks
 
-Choose one form of each and keep it through the text.
+Choose one form of each and keep it through the text. Rules marked (Academy) follow the published rules of the Academy of the Hebrew Language.
+
+## Joining and marks
+
+| Case | Form | Note |
+|---|---|---|
+| Prefix letter before a number or a Latin word | ב־27, ל־3, ה־12, ב־DNA | A maqaf (־) (Academy). The keyboard hyphen (ב-27) is common on screens; the tool notes it and does not count it as an error |
+| Range | 2–3 ימים, 09:00–17:00 | A dash, not a hyphen (Academy) |
+| Abbreviation | ש״ח, מע״מ, בע״מ, דוא״ל | Gershayim (״) before the last letter, not a straight quote mark |
+| Shortened word | מס׳, עמ׳ | Geresh (׳) |
+| Approximation | כ־300 | One approximator only |
+
+## Spelling without vowel points (Academy, rules of 2017)
+
+- הכול when the word stands alone; כל before a noun (כל החנות).
+- מייד, לעיתים, אמיתי, איתך.
+- One spelling for each brand or borrowed word in a text. Brand names may stay in Latin letters: WhatsApp, Instagram, PDF, AI.
 
 ## Prices
 
-| Form | Example | Note |
-|---|---|---|
-| Sign | ₪249 | No space. The sign comes before the number in running Hebrew text |
-| Abbreviation | 249 ש״ח | With gershayim (״), not a straight quote mark |
-| Word | 249 שקלים | For speech and formal text |
+| Form | Example |
+|---|---|
+| Sign | ₪249 or 249 ₪; one position through the text |
+| Abbreviation | 249 ש״ח |
+| Word | 249 שקלים |
 
-- Consumer prices in Israel are shown with VAT included. When you sell to businesses, say which: כולל מע״מ or לפני מע״מ.
+- Never ₪ and ש״ח in the same text.
+- Consumer prices in Israel are shown with VAT included. When you sell to businesses, say which: כולל מע״מ or לא כולל מע״מ. "בלי מע״מ" is unclear.
 - Thousands take a comma: ₪1,490.
-- A range: ₪39 עד ₪99, or 39 עד 99 ש״ח.
+
+## Numbers in text
+
+- In running text, write one to ten in words; use digits for prices and data. Do not mix both in one list.
+- Percent directly after the number: 40%.
+- A bare number needs its noun where the meaning is unclear: עד חמש בקשות בחודש.
 
 ## Dates and hours
 
-- Day before month: 27 בנובמבר 2026, or 27.11.2026. Never month first.
-- The working week runs Sunday to Thursday. "End of the week" means Thursday for most offices.
-- Hours on a 24-hour clock: 09:00 עד 17:00.
-- An offer that ends at midnight: say "עד 31 בדצמבר, 23:59".
-- Check the Hebrew calendar before you set a send date. Friday afternoon, Saturday and holiday eves are poor times to send or to end an offer.
+- Day before month: 27 בנובמבר 2026, or 27.11.2026.
+- The working week runs Sunday to Thursday.
+- A 24-hour clock: 09:00, 23:59.
+- Check the Hebrew calendar before a send date. Friday afternoon, Saturday and holiday eves are poor times to send or to end an offer.
 
 ## Phone numbers
 
@@ -28,15 +49,14 @@ Choose one form of each and keep it through the text.
 |---|---|
 | Mobile | 050-123-4567 |
 | Landline | 03-123-4567 |
-| Other prefixes (07x) | 077-123-4567 |
 | From abroad | +972-50-123-4567 (the leading 0 is dropped) |
 
-## Numbers beside Hebrew
+## Direction
 
-- A prefix letter joins a number with a hyphen: ב-27, ל-3, מ-₪39.
-- Percent: 40% with no space.
-- Numbers and Latin words run left-to-right inside a right-to-left line. Look at the text where it will appear: a line that starts with a number or a Latin word can turn the wrong way.
+Numbers and Latin words run left-to-right inside a right-to-left line. A line that starts with a Latin word or a number can turn the wrong way in an editor or an email. Look at the text where it will appear, on a phone. Remove invisible direction marks that arrive with pasted text.
 
-## Abbreviations
+## Sources
 
-Use gershayim before the last letter: ש״ח, מע״מ, בע״מ, ע״י, דוא״ל. A single shortened word takes a geresh: מס׳, עמ׳.
+- Academy of the Hebrew Language, "על מקף וקו מפריד" and the punctuation rules: hebrew-academy.org.il/topic/hahlatot/punctuation
+- Academy of the Hebrew Language, rules of full spelling (2017): hebrew-academy.org.il/topic/hahlatot/missingvocalizationspelling
+- Academy of the Hebrew Language, the number word: hebrew-academy.org.il/category/שם-המספר
