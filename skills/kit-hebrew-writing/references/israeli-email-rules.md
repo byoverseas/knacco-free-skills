@@ -37,7 +37,7 @@ A court may award up to 1,000 shekels for each message sent knowingly against th
 
 ## What the tool checks
 
-`hebrew_writing_check.py --kind email --promotional` checks the form only: the label in the subject, a named way to refuse with an address, and a sender detail. It cannot know whether the reader consented.
+`hebrew_writing_check.py --kind email --promotional` checks the form only: a named way to refuse with an address, and a sender detail. It cannot know whether the reader consented.
 
 ## Source
 

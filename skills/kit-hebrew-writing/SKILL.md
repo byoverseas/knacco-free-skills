@@ -1,6 +1,6 @@
 ---
 name: kit-hebrew-writing
-description: "Write Hebrew that reads as Hebrew, from a formal book chapter or customer email to a social post: natural wording and syntax, agreement, full spelling, shekel prices, Israeli dates and phone numbers, right-to-left layout and the advertisement label on promotional email, with a local check."
+description: "Write Hebrew that reads as Hebrew, from a formal book chapter or customer email to a social post: natural wording and syntax, agreement, full spelling, shekel prices, Israeli dates and phone numbers and right-to-left layout, with a local check."
 ---
 
 # Hebrew Writing (בודק קופי בעברית)
@@ -16,7 +16,7 @@ Read [the guide](GUIDE.md) before the first edit. Run the tool from this folder.
 1. Writes or rewrites the text as Hebrew: concrete sentences, one speaker and one form of address, everyday words, no structures carried over from English.
 2. Applies the standard forms: maqaf, gershayim, full spelling, number words, shekel prices, dates and Israeli phone numbers, one way through the whole text.
 3. Runs a local check for what a spell checker misses: final letters, number and adjective agreement, mixed address, slash forms, placeholders, invisible marks, translated and office-formal wording.
-4. Checks a promotional email against the three details Israeli law asks it to show: the label פרסומת in the subject, the sender's details, and a way to refuse further messages.
+4. Checks a promotional email for the sender's details and a way to refuse further messages.
 5. Flags lines that will display left-to-right because they start with a Latin word.
 
 ## Route

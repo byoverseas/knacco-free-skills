@@ -64,7 +64,7 @@ What the tool looks for:
 - **Prices and numbers:** a space after ₪, ₪ and ש״ח together, "בלי מע״מ", two words of approximation, an Israeli phone number written as one block.
 - **Not ready:** placeholders such as [קישור], blank lines to fill and TODO.
 - **Direction:** a line that starts with a Latin word.
-- **Promotional email:** the word פרסומת at the start of the subject, a way to refuse with an address, and the sender's details.
+- **Promotional email:** a way to refuse with an address, and the sender's details.
 
 A word that ends in פ gets a note, not an error, because borrowed words and names keep it (קליפ, פיליפ). Wording findings are notes: the tool points, the writer decides.
 

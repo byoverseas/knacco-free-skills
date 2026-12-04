@@ -1,4 +1,4 @@
 interface:
   display_name: "Hebrew Writing"
   short_description: "Hebrew Writing"
-  default_prompt: "Use Hebrew Writing to write or edit Hebrew for Israeli readers, formal or social, then check final letters, abbreviations, shekel prices, phone numbers, direction and the advertisement label."
+  default_prompt: "Use Hebrew Writing to write or edit Hebrew for Israeli readers, formal or social, then check final letters, abbreviations, shekel prices, phone numbers and direction."

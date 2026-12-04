@@ -190,11 +190,8 @@ def check_text(lines, author, out):
 
 
 def check_subject(subject, promotional, out):
-    if promotional and not subject.lstrip().startswith("פרסומת"):
-        out.append(finding("error", 1, "ad-label", subject[:40],
-                           "A promotional email subject in Israel starts with the word פרסומת. See references/israeli-email-rules.md."))
     if subject.count(":") > 1:
-        out.append(finding("warn", 1, "two-colons", subject[:40], "Two colons in one subject. Use a dash after the label's colon."))
+        out.append(finding("warn", 1, "two-colons", subject[:40], "Two colons in one subject. Use a dash for the second break."))
     if len(subject) > 60:
         out.append(finding("note", 1, "subject-length", str(len(subject)), "Over 60 characters. Phones cut the end."))
 
