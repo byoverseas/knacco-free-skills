@@ -24,6 +24,7 @@
   <a href="https://skills.pub/en/repo/byoverseas/knacco-free-skills"><img src="https://img.shields.io/badge/Listed_on-skills.pub-68cee8?style=for-the-badge&labelColor=191b29" alt="Listed on skills.pub"></a>
   <br>
   <a href="https://skills.pub/en/repo/byoverseas/knacco-free-skills"><img src="https://skills.pub/api/claim/badge?repo=byoverseas%2Fknacco-free-skills" alt="listed on skills.pub"></a>
+  <a href="https://www.claudemarketplace.net/skills/knacco"><img src="https://www.claudemarketplace.net/badge/listed.svg" alt="Listed on Claude Code Marketplace" height="20"></a>
 </p>
 
 # Knacco Free Skills
